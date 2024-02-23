@@ -1,1 +1,1 @@
-# The Otherworld Wiki
+# The Otherworld
