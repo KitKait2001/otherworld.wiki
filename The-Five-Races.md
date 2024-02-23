@@ -15,7 +15,7 @@ Type: Normal
 
 (image here)
 
-_A sensitive pink race born from Rose Quartz. They have the ability to heal themselves and others. _
+_A sensitive pink race born from Rose Quartz. They have the ability to heal themselves and others._
 
 The Roseian race is the native race of Roseia, and live within small towns. They will trade with all races, except Onis.
 
@@ -27,7 +27,7 @@ Type: Magical
 
 (image here)
 
-_A magical race and the core of the Otherworld, the Fairies are wise with many tales that they'd rather not disclose to the unworthy. _
+_A magical race and the core of the Otherworld, the Fairies are wise with many tales that they'd rather not disclose to the unworthy._
 
 The Fairies are a winged race native to Enchantia, and live within treetop villages connected by boardwalks.
 
@@ -39,7 +39,7 @@ Type: Magical
 
 (image here)
 
-_A prideful race made of ash and fire. Their hair glows and their skin is burning to the touch. They are at home in the heat, and grow powerful in flames. _
+_A prideful race made of ash and fire. Their hair glows and their skin is burning to the touch. They are at home in the heat, and grow powerful in flames._
 
 The Emberian race is native to Emberia, and live within cities made of basalt and magma.
 
